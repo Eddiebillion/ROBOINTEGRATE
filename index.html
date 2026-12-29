@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Industrial Robotics Integration Companies</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,Helvetica,sans-serif}
+body{background:#081426;color:#eef2f7} a{color:inherit;text-decoration:none}
+nav{position:sticky;top:0;background:#0a1a33;padding:18px 6%;display:flex;justify-content:space-between;z-index:9;border-bottom:1px solid #1d3557}
+.logo{font-weight:800;letter-spacing:1px}.logo span{color:#c9a86a}
+nav div a{margin-left:22px;color:#b8c6da;font-size:14px}
+.hero{min-height:82vh;background:linear-gradient(rgba(6,17,36,.78),rgba(6,17,36,.88)),url(hero.jpg) center/cover;display:flex;align-items:center;padding:70px 6%}
+.hero h1{font-size:clamp(38px,6vw,68px);line-height:1.05;max-width:760px}
+.hero p{color:#c3d0e2;margin:20px 0 28px;max-width:620px;line-height:1.6}
+.btn{background:#c9a86a;color:#081426;padding:14px 24px;border:0;border-radius:6px;font-weight:700;cursor:pointer}
+.btn2{background:transparent;color:#fff;border:1px solid #7d93b2;margin-left:10px}
+section{padding:70px 6%} h2{font-size:34px;margin-bottom:12px}.sub{color:#aebfd6;margin-bottom:30px}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px}
+.filters button{background:#102644;color:#dbe6f3;border:1px solid #24456e;padding:10px 16px;border-radius:30px;cursor:pointer}
+.filters button.active{background:#c9a86a;color:#081426;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+.card{background:#0e2242;border:1px solid #1d3a63;border-radius:12px;overflow:hidden}
+.card img{width:100%;height:190px;object-fit:cover}.card div{padding:20px}
+.card p{color:#aebfd6;line-height:1.55;margin:8px 0}.tag{color:#c9a86a;font-size:12px;letter-spacing:1px;text-transform:uppercase}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:18px;background:#0a1d39}
+.stat b{font-size:34px;color:#c9a86a}.stat p{color:#aebfd6}
+form{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:820px}
+input,select,textarea{padding:14px;border-radius:6px;border:1px solid #24456e;background:#0e2242;color:#fff;width:100%}
+textarea{grid-column:1/-1} footer{padding:34px 6%;background:#050f20;color:#8fa3bd}
+@media(max-width:650px){form{grid-template-columns:1fr}nav div{display:none}}
+</style></head><body>
+<nav><a class="logo">ROBO<span>INTEGRATE</span></a><div><a href="#companies">Companies</a><a href="#services">Services</a><a href="#process">Process</a><a href="#quote">Request Quote</a></div></nav>
+
+<header class="hero"><div><p class="tag">Industrial Automation Partners</p>
+<h1>Industrial Robotics Integration Companies</h1>
+<p>Find trusted integrators for welding, palletizing, assembly, machine tending, vision systems and AGV/AMR automation.</p>
+<a class="btn" href="#companies">Find an Integrator</a><a class="btn btn2" href="#quote">Request a Quote</a></div></header>
+
+<section class="stats">
+<div class="stat"><b>480+</b><p>Integration companies</p></div>
+<div class="stat"><b>12,500+</b><p>Robots installed</p></div>
+<div class="stat"><b>35</b><p>Industries served</p></div>
+<div class="stat"><b>98%</b><p>Client satisfaction</p></div></section>
+
+<section id="companies"><h2>Featured Companies</h2><p class="sub">Filter by specialty.</p>
+<div class="filters">
+<button class="active" onclick="filterCards('all',this)">All</button>
+<button onclick="filterCards('Welding',this)">Welding</button>
+<button onclick="filterCards('Palletizing',this)">Palletizing</button>
+<button onclick="filterCards('Assembly',this)">Assembly</button>
+<button onclick="filterCards('AGV',this)">AGV / AMR</button></div>
+<div class="grid" id="grid"></div></section>
+
+<section id="services"><h2>Services</h2><p class="sub">Complete turnkey automation, from design to support.</p>
+<div class="grid">
+<article class="card"><img src="welding.jpg"><div><p class="tag">Welding</p><h3>Welding &amp; Fabrication</h3><p>Robotic MIG, TIG and laser welding cells with fixtures and safety systems.</p></div></article>
+<article class="card"><img src="agv.jpg"><div><p class="tag">Logistics</p><h3>AGV, AMR &amp; Palletizing</h3><p>Warehouse transport, palletizing, depalletizing and end-of-line automation.</p></div></article>
+<article class="card"><img src="controls.jpg"><div><p class="tag">Controls</p><h3>Programming &amp; Digital Twin</h3><p>PLC, robot programming, simulation, vision inspection and commissioning.</p></div></article>
+</div></section>
+
+<section id="process"><h2>How Integration Works</h2>
+<p class="sub">1. Assess → 2. Design &amp; Simulate → 3. Build → 4. Install → 5. Train &amp; Support</p></section>
+
+<section id="quote"><h2>Request a Quote</h2><p class="sub">Tell us about your automation project.</p>
+<form onsubmit="event.preventDefault();this.innerHTML='<h3>Thank you. Your request has been received.</h3>'">
+<input required placeholder="Company name"><input required placeholder="Your name">
+<input type="email" required placeholder="Email">
+<select><option>Welding</option><option>Palletizing</option><option>Assembly</option><option>Machine Tending</option><option>AGV / AMR</option></select>
+<select><option>Budget: Under $100k</option><option>$100k - $500k</option><option>$500k+</option></select>
+<select><option>Timeline: 1-3 months</option><option>3-6 months</option><option>6+ months</option></select>
+<textarea rows="5" placeholder="Describe your project"></textarea>
+<button class="btn">Submit Request</button></form></section>
+
+<footer>© 2026 RoboIntegrate — Industrial Robotics Integration Companies</footer>
+
+<script>
+const companies=[
+["Apex Robotics Integration","Welding","Detroit, USA","FANUC · KUKA","welding.jpg"],
+["NorthStar Automation","Palletizing","Chicago, USA","ABB · Yaskawa","agv.jpg"],
+["Precision Assembly Systems","Assembly","Stuttgart, Germany","KUKA · FANUC","controls.jpg"],
+["Atlas AGV Solutions","AGV","Rotterdam, Netherlands","MiR · ABB","agv.jpg"],
+["Summit Welding Automation","Welding","Houston, USA","Yaskawa · FANUC","welding.jpg"],
+["Vertex Controls & Robotics","Assembly","Toronto, Canada","ABB · KUKA","controls.jpg"]];
+const grid=document.getElementById('grid');
+function render(f='all'){
+  grid.innerHTML=companies.filter(c=>f=='all'||c[1]==f).map(c=>
+  `<article class="card"><img src="${c[4]}"><div><p class="tag">${c[1]}</p>
+   <h3>${c[0]}</h3><p>${c[2]}<br>Brands: ${c[3]}<br>★★★★★ 4.9</p>
+   <button class="btn" onclick="location.hash='quote'">Request Quote</button>
+   </div></article>`).join('');
+}
+function filterCards(f,b){
+  document.querySelectorAll('.filters button').forEach(x=>x.classList.remove('active'));
+  b.classList.add('active'); render(f);
+}
+render();
+</script>
+</body></html>
